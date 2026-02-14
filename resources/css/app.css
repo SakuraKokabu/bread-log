@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Luxury Salon</title>
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+</head>
+<body>
+
+    <!-- ナビゲーション -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>Luxury Salon</h1>
+        </div>
+        <nav>
+            <a href="#about">サロンについて</a>
+            <a href="#services">施術メニュー</a>
+            <a href="#staff">スタッフ紹介</a>
+            <a href="#contact">ご予約</a>
+        </nav>
+    </header>
+
+    <!-- メインビジュアル -->
+    <section class="hero">
+        <h1>至福の時間を、あなたに</h1>
+        <p>Luxury Salonは、日常を忘れ上質な美と癒しをお届けします。</p>
+        <button class="button">ご予約はこちら</button>
+    </section>
+
+    <!-- サロンについて -->
+    <section id="about" class="section">
+        <h2>サロンについて</h2>
+        <p>静かで落ち着いた空間で、最新美容技術と高級素材を使用した施術を提供。心と体に贅沢なひとときを。</p>
+        <img src="https://source.unsplash.com/800x400/?luxury,spa" alt="サロン内観">
+    </section>
+
+    <!-- 施術メニュー -->
+    <section id="services" class="section services">
+        <h2>施術メニュー</h2>
+        <div class="card">
+            <img src="https://source.unsplash.com/400x200/?facial" alt="フェイシャル">
+            <h3>フェイシャルエステ</h3>
+            <p>肌質に合わせたオーダーメイドケアで、透明感あふれる肌へ。</p>
+        </div>
+        <div class="card">
+            <img src="https://source.unsplash.com/400x200/?massage" alt="ボディトリートメント">
+            <h3>ボディトリートメント</h3>
+            <p>アロマオイルで全身を優しくほぐし、日々の疲れをリセット。</p>
+        </div>
+        <div class="card">
+            <img src="https://source.unsplash.com/400x200/?luxury" alt="スペシャルコース">
+            <h3>スペシャルコース</h3>
+            <p>フェイシャルとボディの組み合わせで、贅沢なトータルケアを。</p>
+        </div>
+    </section>
+
+    <!-- スタッフ紹介 -->
+    <section id="staff" class="section">
+        <h2>スタッフ紹介</h2>
+        <div class="card">
+            <img src="https://source.unsplash.com/200x200/?woman,portrait" alt="田中美香">
+            <h3>田中 美香</h3>
+            <p>オーナーセラピスト。丁寧で上質な施術が人気。</p>
+        </div>
+        <div class="card">
+            <img src="https://source.unsplash.com/200x200/?woman,portrait,2" alt="佐藤結衣">
+            <h3>佐藤 結衣</h3>
+            <p>フェイシャルスペシャリスト。肌質に合わせたケアが得意。</p>
+        </div>
+    </section>
+
+    <!-- ご予約・お問い合わせ -->
+    <section id="contact" class="section services">
+        <h2>ご予約・お問い合わせ</h2>
+        <p>お電話またはメールでご予約可能です。お気軽にお問い合わせください。</p>
+        <p>電話: 03-1234-5678</p>
+        <p>メール: info@luxurysalon.jp</p>
+        <button class="button">予約フォームへ</button>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+        <p>Luxury Salon &copy; 2025 All Rights Reserved.</p>
+        <p>〒123-4567 東京都港区南青山1-2-3</p>
+    </footer>
+
+</body>
+</html>

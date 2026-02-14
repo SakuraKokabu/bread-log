@@ -1,0 +1,194 @@
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    color: #3a3a3a;
+    background-color: #f5ebe0;
+    line-height: 1.9;   /* ← これ超大事 */
+}
+
+/* ナビ */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff1e6;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+    font-family: 'Zen Kurenaido', 'Noto Sans JP', sans-serif;
+    letter-spacing: 0.12em;   /* ← 少し戻す */
+    font-weight: 700;         /* ← しっかり太く */
+    text-decoration: none;
+    color: #2f2f2f;
+    padding: 6px 4px;         /* ← 余白を増やして“間”を作る */
+}
+
+
+.logo {
+    font-family: 'Zen Kurenaido', 'Noto Sans JP', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.12em;
+    color: #6b4e3d;
+}
+
+h1, h2, h3 {
+    font-family: 'Noto Sans JP', sans-serif;
+    letter-spacing: 0.04em;
+}
+
+h3 {
+    margin-left: 48px;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* ヒーロー */
+.hero {
+    background-image: url('https://source.unsplash.com/1200x500/?bread,bakery,oven');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 140px 50px;
+}
+
+.hero h1 {
+    font-family: 'Zen Kurenaido', 'Noto Sans JP', sans-serif;
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/* ボタン */
+.button {
+    padding: 14px 36px;
+    background: linear-gradient(145deg, #8b5e3c, #a47250);
+    color: #fffdf5;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 4px 12px rgba(139,94,60,0.4);
+    display: inline-block;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(139,94,60,0.5);
+}
+
+/* セクション共通 */
+.section {
+    padding: 100px 50px;
+}
+
+.section h2 {
+    margin-left: 40px;     /* ← 少し大胆に */
+    padding-left: 14px;
+    border-left: 4px solid #a47250;
+    margin-bottom: 40px;
+}
+
+/* セクション背景 */
+.news { background-color: #fdf3eb; }
+.products { background-color: #fff8f2; }
+.breads { background-color: #fdf3eb; }
+.notes { background-color: #fff8f2; }
+.bakers { background-color: #fdf3eb; }
+.ingredients { background-color: #fff8f2; }
+.access { background-color: #fdf3eb; }
+.sns { background-color: #fff8f2; }
+.order { background-color: #fdf3eb; }
+
+/* カード */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 220px;
+    background-color: #fffaf5;
+    padding: 30px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+    transform: rotate(-0.3deg);
+}
+
+.card:nth-child(even) {
+    transform: rotate(0.3deg);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* オプション */
+.extras ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+
+    display: flex;
+    flex-direction: row;      /* ← column を消す or row にする */
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;          /* スマホで折り返し */
+}
+
+.extras li {
+    width: 220px;
+    background-color: #f9e5d8;
+    padding: 14px 10px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 400;      /* ← ここ */
+    font-size: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.extras li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+
+
+/* SNS */
+.sns-links a {
+    margin-right: 20px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+.sns-line { background-color: #00b800; }
+.sns-x { background-color: #1a91da; }
+
+/* フッター */
+footer {
+    background-color: #e4d1c5;
+    text-align: center;
+    padding: 30px 0;
+    color: #4a3c34;
+    font-size: 14px;
+}
+
+/* レスポンシブ */
+@media screen and (max-width: 768px) {
+    .card { width: 100%; }
+}
